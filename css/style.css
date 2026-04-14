@@ -1,0 +1,234 @@
+* {
+     font-family: "Roboto", sans-serif;
+     font-weight: 700;
+     color: #525b52 ;
+     text-align: center;
+     box-sizing: border-box;
+}
+/* navBar */
+nav{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     background-color: #525B44;
+     border-radius: 8px;
+     -webkit-border-radius: 8px;
+     -moz-border-radius: 8px;
+     -ms-border-radius: 8px;
+     -o-border-radius: 8px;
+     padding: 10px;
+      box-shadow: 2px 4px 22px 1px #525b52;
+     border: 1px solid #525b52;
+     margin-bottom: 200px;
+}
+.nav-bramd a {
+     text-decoration: none;
+     font-weight: bold;
+     color: #5A6C57;
+     font-size: 25px;
+}
+nav ul {
+     display: flex;
+     justify-content: space-between;
+}
+nav ul li {
+     padding: 0 40px;
+     margin: 0 10px;
+     list-style: none;
+}
+nav ul li a {
+text-decoration: none;
+font-size: 16px;
+color: #85A98F;
+}
+/* navBar */
+/* cards */
+.hero-section{
+display: inline-block;
+margin: 20px;
+text-align: center;
+padding: 8rem;
+}
+.title {
+    text-align: center;
+}
+
+.hero-section h1{
+margin-bottom: 10px;
+color: #5A6C57;
+}
+.box-hero i{
+    color: #85A98F;
+    font-size:3rem ;
+    margin: 20px;
+}
+.section-grid{
+gap: 20px;
+display: flex;
+}
+.box-hero{
+       background-color: rgba(234, 238, 241, 0.906);
+       align-items: center;
+          box-shadow: 2px 4px 22px 1px #525b52;
+       border-radius:8px ;
+       -webkit-border-radius:8px ;
+       -moz-border-radius:8px ;
+       -ms-border-radius:8px ;
+       -o-border-radius:8px ;
+}
+.box-hero h2{
+    margin-bottom: 10px;
+    font-size:2,5rem ;
+    margin: 10px;
+}
+.box-hero p{
+    margin-bottom: 20px;
+    font-size: 1rem;
+    margin: 10px;
+}
+/* cards */
+h1 {
+     color: #525b52;
+}
+h2 {
+     color: #465144;
+}
+.btn {
+     background-color: #85A98F;
+     color: #525b52;
+     border: none;
+     width: 150px;
+     height: 50px;
+     border-radius: 5px;
+     -webkit-border-radius:;
+     -moz-border-radius:;
+     -ms-border-radius:;
+     -o-border-radius:;
+}
+/* 
+525B44
+5A6C57
+85A98F
+D3F1DF
+ */
+ form {
+     max-width: 600px;
+     height: 600px;
+     margin: auto;
+     display: block;
+     align-items: center;
+     text-align: center;
+     padding: 20px;
+     border-radius: 8px;
+     -webkit-border-radius:;
+     -moz-border-radius:;
+     -ms-border-radius:;
+     -o-border-radius:;
+     box-shadow: 2px 4px 22px 1px #525b52;
+     border: 1px solid #525b52;
+}
+form input {
+     padding: 10px;
+     margin: 20px;
+     width:400px ;
+     border-radius: 5px;
+     -webkit-border-radius:;
+     -moz-border-radius:;
+     -ms-border-radius:;
+     -o-border-radius:;
+     box-shadow: 2px 4px 22px 1px #525b52;
+     border: 1px solid #525b52;
+}
+form .btn {
+  width: 250px;
+     border: 1px solid ;
+     font-weight: bold;
+     font-size: 22px;
+       box-shadow: 2px 4px 22px 1px #525b52;
+}
+.form {
+  max-width: 600px;
+     height: 300px;
+}
+/* style cv */
+.card {
+     width: 350px;
+     margin:20px auto;
+     padding: 15px;
+     border: 1px solid #525b52;
+        box-shadow: 2px 4px 22px 1px #525b52;
+}
+.card-img {
+     width: 120px;
+     height: 120px;
+     margin: 10px auto;
+  
+}
+.card-img img {
+     max-width: 100%;
+     max-height: 100%;
+     border-radius: 50%;
+     -webkit-border-radius:;
+     -moz-border-radius:;
+     -ms-border-radius:;
+     -o-border-radius:;
+}
+.card-text {
+    font-size: 14px;
+}
+.card-skills ul {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     list-style: none;
+}
+.card-skills ul li {
+     margin: 0 5px;
+     text-align: center;
+     border-radius:10px;
+     -webkit-border-radius:10px;
+     -moz-border-radius:10px;
+     -ms-border-radius:10px;
+     -o-border-radius:10px;
+}
+.card-btns {
+     margin: 10px ;
+}
+.card-btns a {
+     text-decoration: none;
+     font-size: 20px;
+     font-weight: bold;
+}
+.card-btns a button {
+    background-color: #5A6C57;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    color: #D3F1DF;
+    box-shadow: 2px 4px 22px 1px #525b52;
+}
+.card-icon {
+     margin: 20px auto;
+}
+.card-icon a {
+     text-decoration: none;
+}
+.card-icon a i {
+     font-size: 30px;
+} 
+.card-icon  .fa-facebook{
+color: #1c0eb8;
+}
+.card-icon .fa-github {
+     color: #070707;
+}
+.card-icon .fa-linkedin {
+     color: #282458;
+}
+.card-icon .fa-envelope {
+     color: rgb(214, 79, 79);
+}
